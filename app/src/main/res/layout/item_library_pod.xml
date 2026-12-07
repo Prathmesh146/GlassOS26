@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <com.glassos26.launcher.glass.LiquidGlassContainerView
+        android:id="@+id/library_pod_card"
+        android:layout_width="match_parent"
+        android:layout_height="156dp">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="2"
+            android:padding="12dp"
+            android:rowCount="2">
+
+            <ImageView
+                android:id="@+id/pod_icon_0"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:layout_rowWeight="1"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter" />
+
+            <ImageView
+                android:id="@+id/pod_icon_1"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:layout_rowWeight="1"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter" />
+
+            <ImageView
+                android:id="@+id/pod_icon_2"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:layout_rowWeight="1"
+                android:contentDescription="@null"
+                android:scaleType="fitCenter" />
+
+            <GridLayout
+                android:id="@+id/pod_mini_quadrant"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:layout_rowWeight="1"
+                android:columnCount="2"
+                android:padding="3dp"
+                android:rowCount="2">
+
+                <ImageView
+                    android:id="@+id/pod_mini_0"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="2dp"
+                    android:layout_rowWeight="1"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/pod_mini_1"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="2dp"
+                    android:layout_rowWeight="1"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/pod_mini_2"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="2dp"
+                    android:layout_rowWeight="1"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
+
+                <ImageView
+                    android:id="@+id/pod_mini_3"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="2dp"
+                    android:layout_rowWeight="1"
+                    android:contentDescription="@null"
+                    android:scaleType="fitCenter" />
+            </GridLayout>
+        </GridLayout>
+    </com.glassos26.launcher.glass.LiquidGlassContainerView>
+
+    <TextView
+        android:id="@+id/library_pod_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:ellipsize="end"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:textColor="#FFFFFFFF"
+        android:textSize="13sp" />
+
+</LinearLayout>

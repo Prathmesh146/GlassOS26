@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <FrameLayout
+        android:id="@+id/blur_target"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/workspace_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingBottom="156dp"
+            android:clipToPadding="false" />
+
+        <LinearLayout
+            android:id="@+id/bottom_chrome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <LinearLayout
+                android:id="@+id/page_indicator"
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"
+                android:layout_marginBottom="8dp"
+                android:gravity="center"
+                android:orientation="horizontal" />
+
+            <com.glassos26.launcher.ui.SearchPillView
+                android:id="@+id/search_pill"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/search_pill_height"
+                android:layout_marginBottom="@dimen/search_pill_margin_bottom" />
+
+            <com.glassos26.launcher.ui.DockView
+                android:id="@+id/dock_view"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dock_height"
+                android:layout_marginStart="@dimen/dock_margin_horizontal"
+                android:layout_marginEnd="@dimen/dock_margin_horizontal"
+                android:layout_marginBottom="@dimen/dock_margin_bottom" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/folder_modal_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+
+    <com.glassos26.launcher.drawer.SpotlightOverlayView
+        android:id="@+id/spotlight_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone" />
+</FrameLayout>

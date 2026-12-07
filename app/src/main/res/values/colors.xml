@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_tint_light">#38FFFFFF</color>
+    <color name="glass_tint_dark">#4D12141A</color>
+    <color name="glass_tint_clear">#1FFFFFFF</color>
+    <color name="glass_overlay_scrim">#66000000</color>
+
+    <color name="glass_rim_highlight">#B3FFFFFF</color>
+    <color name="glass_rim_mid">#26FFFFFF</color>
+    <color name="glass_rim_bottom">#55FFFFFF</color>
+
+    <color name="glass_text_primary">#FFFFFFFF</color>
+    <color name="glass_text_secondary">#B3FFFFFF</color>
+    <color name="glass_text_dark_primary">#FF12141A</color>
+    <color name="glass_text_dark_secondary">#B312141A</color>
+
+    <color name="glass_accent_blue">#FF0A84FF</color>
+    <color name="glass_accent_green">#FF30D158</color>
+    <color name="glass_accent_orange">#FFFF9F0A</color>
+    <color name="glass_accent_red">#FFFF453A</color>
+
+    <color name="glass_pill_bg">#33FFFFFF</color>
+    <color name="glass_sheet_bg">#CC1C1E26</color>
+</resources>

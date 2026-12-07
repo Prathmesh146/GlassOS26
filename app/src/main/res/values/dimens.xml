@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="grid_columns">4</integer>
+    <integer name="grid_rows">6</integer>
+    <integer name="dock_slots">4</integer>
+
+    <dimen name="glass_corner_radius">24dp</dimen>
+    <dimen name="widget_corner_radius">22dp</dimen>
+    <dimen name="dock_corner_radius">28dp</dimen>
+    <dimen name="pill_corner_radius">22dp</dimen>
+    <dimen name="rim_stroke_width">1dp</dimen>
+
+    <dimen name="icon_size">56dp</dimen>
+    <dimen name="icon_corner_radius">14dp</dimen>
+    <dimen name="folder_mini_icon_size">18dp</dimen>
+
+    <dimen name="dock_height">84dp</dimen>
+    <dimen name="dock_margin_horizontal">16dp</dimen>
+    <dimen name="dock_margin_bottom">16dp</dimen>
+
+    <dimen name="search_pill_height">40dp</dimen>
+    <dimen name="search_pill_margin_bottom">12dp</dimen>
+
+    <dimen name="workspace_padding_horizontal">16dp</dimen>
+    <dimen name="workspace_padding_top">32dp</dimen>
+    <dimen name="workspace_padding_bottom">12dp</dimen>
+
+    <dimen name="widget_padding">14dp</dimen>
+    <dimen name="sheet_corner_radius">28dp</dimen>
+</resources>

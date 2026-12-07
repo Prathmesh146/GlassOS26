@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.glassos26.launcher.ui.CellLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cell_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="@dimen/workspace_padding_horizontal"
+    android:paddingTop="@dimen/workspace_padding_top"
+    android:paddingEnd="@dimen/workspace_padding_horizontal"
+    android:paddingBottom="@dimen/workspace_padding_bottom"
+    android:clipChildren="false"
+    android:clipToPadding="false" />

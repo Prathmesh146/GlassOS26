@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlassOS 26</string>
+
+    <string name="search_hint">Search apps</string>
+    <string name="search_pill_label">Search</string>
+    <string name="app_library_title">App Library</string>
+    <string name="recent_apps_title">Suggestions</string>
+
+    <string name="customize_title">Customize Home</string>
+    <string name="customize_icon_style">Icon Style</string>
+    <string name="icon_style_light">Light</string>
+    <string name="icon_style_dark">Dark</string>
+    <string name="icon_style_color_tinted">Color-Tinted</string>
+    <string name="icon_style_clear_glass">Clear Glass</string>
+    <string name="customize_jiggle_mode">Edit Home Screen</string>
+    <string name="customize_add_widget">Add Widget</string>
+    <string name="customize_done">Done</string>
+
+    <string name="widget_picker_title">Add Widget</string>
+    <string name="widget_section_built_in">GlassOS Widgets</string>
+    <string name="widget_section_system">System Widgets</string>
+    <string name="widget_clock_title">Clock</string>
+    <string name="widget_battery_title">Battery</string>
+    <string name="widget_calendar_title">Calendar</string>
+    <string name="widget_focus_timer_title">Focus Timer</string>
+
+    <string name="battery_charging">Charging</string>
+    <string name="battery_discharging">On Battery</string>
+    <string name="calendar_no_events">No upcoming events</string>
+    <string name="calendar_permission_needed">Tap to allow Calendar access</string>
+
+    <string name="focus_mode_work">Focus</string>
+    <string name="focus_mode_break">Break</string>
+    <string name="focus_start">Start</string>
+    <string name="focus_pause">Pause</string>
+    <string name="focus_reset">Reset</string>
+
+    <string name="folder_default_name">Folder</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_app_info">App Info</string>
+</resources>
