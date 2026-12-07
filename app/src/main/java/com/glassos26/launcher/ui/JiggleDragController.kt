@@ -44,8 +44,8 @@ class JiggleDragController(
             existing.animateToFinalPosition(initialTarget)
             return
         }
-        val spring = SpringAnimation(view, DynamicAnimation.ROTATION).apply {
-            spring = SpringForce().apply {
+        val springAnim = SpringAnimation(view, DynamicAnimation.ROTATION).apply {
+            this.spring = SpringForce().apply {
                 stiffness = SpringForce.STIFFNESS_LOW
                 dampingRatio = SpringForce.DAMPING_RATIO_NO_BOUNCY
             }
@@ -56,8 +56,8 @@ class JiggleDragController(
                 }
             }
         }
-        activeSprings[view] = spring
-        spring.animateToFinalPosition(initialTarget)
+        activeSprings[view] = springAnim
+        springAnim.animateToFinalPosition(initialTarget)
     }
 
     fun stopJiggle(view: View) {
